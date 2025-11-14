@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GABRIEL OSINT te enseña - Inteligencia de Fuentes Abiertas</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ff6600",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+            },
+            fontFamily: {
+              "display": ["Work Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 sm:px-10 md:px-20 lg:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-white/10 px-4 md:px-10 py-3 mb-8">
+<div class="flex items-center gap-4 text-white">
+<div class="size-6 text-primary">
+<span class="material-symbols-outlined text-3xl">hub</span>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">GABRIEL te enseña OSINT</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#inicio">Inicio</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#beneficios">Beneficios</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#herramientas">Herramientas</a>
+<a class="text-white text-sm font-medium leading-normal hover:text-primary transition-colors" href="#contacto">Contacto</a>
+</div>
+</div>
+</header>
+<!-- HeroSection -->
+<div class="mb-12" id="inicio">
+<div class="@container">
+<div class="@[480px]:p-4">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-lg items-start justify-end px-4 pb-10 @[480px]:px-10" data-alt="Abstract network of interconnected data points on a dark background" style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(16, 22, 34, 1) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuATDBVc6PsF2B1V1-Liz5BYq0ANUbNGi-pM2Y-osl9t3Wn9QW2KuzO_MWpJjei4w2UAJ9UBm6HvwGby0v_enV5SA5rkSz8IHvM4pHTiLcYWg97Z-RXLtpT-Rb0tlKdVKoRSpifaUZtIGWillewTChmqJ23zS9EUpaB-24ZfHRytq5cSvZEk6XjwZjuXdwzP4QEVw5xio2ZUyWiTXks9vhNTM62AICxCR2WgYV1MRkfbGZkC3sb-l-84bKqdo7CUnjVg5GDpVYVStUY");'>
+<div class="flex flex-col gap-2 text-left">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">GABRIEL te enseña OSINT: Inteligencia de Fuentes Abiertas</h1>
+<h2 class="text-white/80 text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">Los datos públicos al alcance de todos.</h2>
+</div>
+<a class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:opacity-90 transition-opacity" href="#beneficios">
+<span class="truncate">Aprender más</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- BodyText -->
+<p class="text-white/90 text-base md:text-lg font-normal leading-relaxed pb-8 pt-1 px-4 text-center">OSINT es usar información que ya está disponible para todos, y organizarla para entender mejor el mundo.</p>
+<!-- SectionHeader: Beneficios -->
+<div class="mb-6" id="beneficios">
+<h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Beneficios de OSINT</h2>
+</div>
+<!-- TextGrid: Beneficios -->
+<div class="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-4 px-4 mb-12">
+<div class="flex flex-1 gap-4 rounded-lg border border-white/10 bg-[#141b2b] p-4 flex-col items-start">
+<div class="text-primary rounded-md bg-primary/20 p-2 mb-2"> <span class="material-symbols-outlined">visibility</span> </div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-base font-bold leading-tight">Transparencia y Acceso Abierto</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">Utiliza datos disponibles públicamente, promoviendo la claridad y la accesibilidad.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-lg border border-white/10 bg-[#141b2b] p-4 flex-col items-start">
+<div class="text-primary rounded-md bg-primary/20 p-2 mb-2"><span class="material-symbols-outlined">gavel</span></div>
+<div class="flex flex-col gap-1">
+<h3 class="text-white text-base font-bold leading-tight">Impacto Ético y Social</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">Fundamental para investigaciones responsables que respetan la privacidad y la legalidad.</p>
+</div>
+</div>
+</div>
+<!-- SectionHeader: Herramientas OSINT -->
+<div class="mb-6" id="herramientas">
+<h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Herramientas OSINT Populares</h2>
+</div>
+<!-- Grid: Herramientas -->
+<div class="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-4 px-4 mb-12">
+<div class="flex flex-col gap-3 rounded-lg border border-white/10 bg-[#141b2b] p-4">
+<div class="flex items-center gap-3">
+<div class="text-primary"><span class="material-symbols-outlined">search</span></div>
+<h3 class="text-white text-base font-bold leading-tight">Google Dorking</h3>
+</div>
+<p class="text-white/60 text-sm font-normal leading-normal">Técnicas de búsqueda avanzada para encontrar información específica no fácilmente visible.</p>
+<a class="text-primary text-sm font-bold hover:underline mt-auto pt-2" href="#">Ver recurso</a>
+</div>
+<div class="flex flex-col gap-3 rounded-lg border border-white/10 bg-[#141b2b] p-4">
+<div class="flex items-center gap-3">
+<div class="text-primary"><span class="material-symbols-outlined">terminal</span></div>
+<h3 class="text-white text-base font-bold leading-tight">Kali Linux</h3>
+</div>
+<p class="text-white/60 text-sm font-normal leading-normal">Distribución de Linux con cientos de herramientas preinstaladas para OSINT y ciberseguridad.</p>
+<a class="text-primary text-sm font-bold hover:underline mt-auto pt-2" href="#">Ver recurso</a>
+</div>
+</div>
+<!-- SectionHeader: Casos de Uso -->
+<div class="mb-6" id="casos">
+<h2 class="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Casos de Uso</h2>
+</div>
+<!-- Grid: Casos de Uso -->
+<div class="grid grid-cols-[repeat(auto-fit,minmax(250px,1fr))] gap-4 px-4 mb-12">
+<div class="flex flex-col gap-3 rounded-lg border border-white/10 bg-[#141b2b] p-4">
+<div class="text-primary"><span class="material-symbols-outlined">security</span></div>
+<h3 class="text-white text-base font-bold leading-tight">Investigación de Ciberseguridad</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">Identificar huellas digitales, vulnerabilidades y amenazas potenciales en sistemas y redes.</p>
+</div>
+<div class="flex flex-col gap-3 rounded-lg border border-white/10 bg-[#141b2b] p-4">
+<div class="text-primary"><span class="material-symbols-outlined">group</span></div>
+<h3 class="text-white text-base font-bold leading-tight">Análisis de Redes Sociales</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">Monitorear tendencias, investigar perfiles y comprender la opinión pública sobre diversos temas.</p>
+</div>
+<div class="flex flex-col gap-3 rounded-lg border border-white/10 bg-[#141b2b] p-4">
+<div class="text-primary"><span class="material-symbols-outlined">bug_report</span></div>
+<h3 class="text-white text-base font-bold leading-tight">Análisis de Vulnerabilidad</h3>
+<p class="text-white/60 text-sm font-normal leading-normal">Descubrir información expuesta que podría ser explotada por actores maliciosos.</p>
+</div>
+</div>
+<!-- Contact Section -->
+<div class="rounded-lg border border-white/10 bg-[#141b2b] p-6 md:p-8 my-12" id="contacto">
+<div class="flex flex-col gap-4 text-center items-center">
+<h2 class="text-white text-2xl font-bold leading-tight">¿Quieres aprender más sobre OSINT?</h2>
+<p class="text-white/80 text-base max-w-lg">¡Contacta con GABRIEL QUIROGA para resolver tus dudas y empezar tu camino en la inteligencia de fuentes abiertas!</p>
+<form class="w-full max-w-md flex flex-col gap-4 mt-4">
+<input class="h-10 px-4 rounded-md bg-[#232f48] border-white/10 text-white placeholder:text-white/40 focus:ring-2 focus:ring-primary focus:border-primary" placeholder="Nombre" type="text"/>
+<input class="h-10 px-4 rounded-md bg-[#232f48] border-white/10 text-white placeholder:text-white/40 focus:ring-2 focus:ring-primary focus:border-primary" placeholder="Correo electrónico" type="email"/>
+<textarea class="min-h-[100px] p-4 rounded-md bg-[#232f48] border-white/10 text-white placeholder:text-white/40 focus:ring-2 focus:ring-primary focus:border-primary" placeholder="Mensaje"></textarea>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity" type="submit">
+<span class="truncate">Enviar Mensaje</span>
+</button>
+</form>
+</div>
+</div>
+<!-- Footer -->
+<footer class="border-t border-solid border-white/10 mt-12 py-8 px-4">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-4 text-white">
+<div class="size-5 text-primary">
+<span class="material-symbols-outlined text-2xl">hub</span>
+</div>
+<h2 class="text-white/80 text-base font-bold">GABRIEL OSINT</h2>
+</div>
+<div class="flex gap-6">
+<a class="text-white/60 hover:text-primary text-sm font-medium transition-colors" href="#inicio">Inicio</a>
+<a class="text-white/60 hover:text-primary text-sm font-medium transition-colors" href="#herramientas">Recursos</a>
+<a class="text-white/60 hover:text-primary text-sm font-medium transition-colors" href="#contacto">Contacto</a>
+</div>
+</div>
+<div class="text-center text-white/40 text-xs mt-6 pt-6 border-t border-white/10">
+<p>El uso de OSINT debe respetar la privacidad y la legalidad. Utiliza estas herramientas de forma ética y responsable. © 2024 Gabriel Quiroga.</p>
+</div>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</body></html>
